@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <h2>TaskFlow</h2>
+            </div>
+            <p class="menu-title">MENU</p>
+
+            <nav>
+                <a href="#" class="nav-link active">
+                    <span>▦</span> Dashboard
+                </a>
+                <a href="#task-section" class="nav-link">
+                    <span>✓</span> My Tasks
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-note">
+                    <span>🌱</span>
+                    <h3>Stay Productive!</h3>
+                    <p>Small steps every day lead to big results.</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="welcome-text">YOUR PERSONAL WORKSPACE</p>
+                    <h1>My Dashboard</h1>
+                </div>
+                <div class="profile">
+                    <div class="avatar">T</div>
+                    <span>Task Manager</span>
+                </div>
+            </header>
+
+            <section class="greeting">
+                <div>
+                    <p id="current-date">Your productivity starts here</p>
+                    <h2>Good day! 👋</h2>
+                    <p>Organize your tasks and make today productive.</p>
+                </div>
+                <div class="greeting-icon">🌿</div>
+            </section>
+
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon total-icon">▤</div>
+                    <p>Total Tasks</p>
+                    <h2 id="total-count">0</h2>
+                    <span>All your tasks</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon pending-icon">◷</div>
+                    <p>Pending Tasks</p>
+                    <h2 id="pending-count">0</h2>
+                    <span>Tasks to complete</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon completed-icon">✓</div>
+                    <p>Completed Tasks</p>
+                    <h2 id="completed-count">0</h2>
+                    <span>Great progress!</span>
+                </div>
+
+            </section>
+
+            <section class="content-grid">
+
+                <div class="task-panel" id="task-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>My Tasks</h2>
+                            <p>Manage your daily activities</p>
+                        </div>
+                        <span class="task-label">TASK LIST</span>
+                    </div>
+
+                    <form id="task-form" class="task-form">
+
+                        <input
+                            type="text"
+                            id="task-input"
+                            placeholder="What do you need to do?"
+                            maxlength="100"
+                            required
+                        >
+
+                        <select id="category-input">
+                            <option value="Personal">Personal</option>
+                            <option value="Study">Study</option>
+                            <option value="Work">Work</option>
+                        </select>
+
+                        <button type="submit" id="add-button">
+                            + Add Task
+                        </button>
+
+                    </form>
+
+                    <div class="filter-container">
+
+                        <div class="filters">
+                            <button class="filter-btn active" data-filter="all">
+                                All
+                            </button>
+
+                            <button class="filter-btn" data-filter="pending">
+                                Pending
+                            </button>
+
+                            <button class="filter-btn" data-filter="completed">
+                                Completed
+                            </button>
+                        </div>
+
+                        <span id="visible-count">0 tasks</span>
+
+                    </div>
+
+                    <div id="task-list" class="task-list">
+                        <div class="empty-state">
+                            <div>📝</div>
+                            <h3>No tasks yet</h3>
+                            <p>Add your first task to get started!</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <aside class="progress-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Your Progress</h2>
+                            <p>Track your achievements</p>
+                        </div>
+                    </div>
+
+                    <div class="progress-circle" id="progress-circle">
+                        <div class="progress-inner">
+                            <h2 id="progress-percent">0%</h2>
+                            <p>Completed</p>
+                        </div>
+                    </div>
+
+                    <div class="progress-details">
+                        <div>
+                            <span class="legend-dot green"></span>
+                            Completed
+                            <strong id="progress-completed">0</strong>
+                        </div>
+
+                        <div>
+                            <span class="legend-dot gray"></span>
+                            Remaining
+                            <strong id="progress-pending">0</strong>
+                        </div>
+                    </div>
+
+                    <div class="motivation">
+                        <span>💡</span>
+                        <h3>Keep Going!</h3>
+                        <p>Every completed task brings you one step closer to your goals.</p>
+                    </div>
+
+                </aside>
+
+            </section>
+
+            <footer>
+                <p>© 2026 TaskFlow. Stay focused, stay productive.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
